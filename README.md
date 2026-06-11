@@ -21,3 +21,7 @@
 ✅ User-Friendly and Professional Dashboard Design
 
 ✅ Data-Driven Decision Support for investors, developers, and market analysts
+
+
+## dashboard screenshot
+https://github.com/palpari181-boop/CodeAlpha_Real-Estates-Market-Trend-Analysis-Dashboard/blob/fcb2239c7bad6fa41a1dde2f6bafd6ccc9f70931/dashboard.png
